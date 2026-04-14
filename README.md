@@ -157,7 +157,7 @@ This project was completed as a **Capstone Project** under the **Data Science Ce
 ## 🙋 About Me
 
 **Venkata Sai Sushanth Bongarala**
-Final Year B.Tech — Computer Science (AI & ML)
+Graduated in B.Tech — Computer Science (AI & ML)
 📍 Hyderabad, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/bvssushanth)
