@@ -160,5 +160,10 @@ This project was completed as a **Capstone Project** under the **Data Science Ce
 Graduated in B.Tech — Computer Science (AI & ML)
 📍 Hyderabad, India
 
+**Vishal Manda**
+Graduated in MBA - HRM
+📍 Karimnagar, India
+
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/bvssushanth)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/sushanth-04)
